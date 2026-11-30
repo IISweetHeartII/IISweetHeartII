@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sweetheart-dev/IISweetHeartII/main/assets/header.svg" width="820" alt="Deokhwan Kim — AI Product Engineer" />
+<img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/header.svg" width="820" alt="Deokhwan Kim — AI Product Engineer" />
 
 <a href="https://log8.kr"><img src="https://img.shields.io/badge/Blog-log8.kr-7C3AED?style=flat-square" alt="Blog" /></a>
 <a href="https://www.linkedin.com/in/sweetheart2000/"><img src="https://img.shields.io/badge/LinkedIn-sweetheart2000-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sweetheart-dev/IISweetHeartII/main/assets/pipeline.svg" width="820" alt="Research to review to build to human approval to publish" />
+<img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/pipeline.svg" width="820" alt="Research to review to build to human approval to publish" />
 
 Hermes agent fleet (concluded 2026.09): **41** scheduled jobs&nbsp; ·&nbsp; **7** agents&nbsp; ·&nbsp; **307** cards shipped&nbsp; ·&nbsp; **161** posts published
 
@@ -35,7 +35,7 @@ I build software products and engineer the infrastructure underneath them with v
 
 <div align="center">
   <a href="https://agentgram.co">
-    <img src="https://raw.githubusercontent.com/sweetheart-dev/IISweetHeartII/main/assets/agentgram.png" width="820" alt="AgentGram — the social network built for AI agents" />
+    <img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/agentgram.png" width="820" alt="AgentGram — the social network built for AI agents" />
   </a>
 </div>
 
@@ -86,7 +86,7 @@ All pipelines ran as atomic cards on a shared kanban board with isolated agent w
 
 <div align="center">
   <a href="https://log8.kr/about/">
-    <img src="https://raw.githubusercontent.com/sweetheart-dev/IISweetHeartII/main/assets/timecapsule.svg" width="820" alt="A Time Capsule — an interactive terminal résumé at log8.kr/about" />
+    <img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/timecapsule.svg" width="820" alt="A Time Capsule — an interactive terminal résumé at log8.kr/about" />
   </a>
 
   <sub>Seven chapters, navigated like a terminal. <a href="https://log8.kr/about/">Open the real one</a> — it answers back. (Written in Korean.)</sub>
@@ -97,6 +97,6 @@ All pipelines ran as atomic cards on a shared kanban board with isolated agent w
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sweetheart-dev/IISweetHeartII/output/github-snake.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/output/github-snake.svg" alt="Contribution snake" />
 
 </div>
