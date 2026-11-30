@@ -29,7 +29,7 @@ jobs:
           npm install --no-save generate-snake-animation@3.5.0
           node --import ./scripts/contribution-source-patch.mjs \
             node_modules/generate-snake-animation/cli.js \
-            --github_user IISweetHeartII \
+            --github_user sweetheart-dev \
             --github_token ${{ github.token }} \
             --output dist/github-snake.svg
 

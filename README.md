@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/IISweetHeartII/IISweetHeartII/main/assets/header.svg" width="820" alt="Deokhwan Kim — AI Product Engineer" />
+<img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/header.svg" width="820" alt="Deokhwan Kim — AI Product Engineer" />
 
 <a href="https://log8.kr"><img src="https://img.shields.io/badge/Blog-log8.kr-7C3AED?style=flat-square" alt="Blog" /></a>
 <a href="https://www.linkedin.com/in/sweetheart2000/"><img src="https://img.shields.io/badge/LinkedIn-sweetheart2000-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/IISweetHeartII/IISweetHeartII/main/assets/pipeline.svg" width="820" alt="Research to review to build to human approval to publish" />
+<img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/pipeline.svg" width="820" alt="Research to review to build to human approval to publish" />
 
 **41** scheduled jobs&nbsp; ·&nbsp; **7** agents&nbsp; ·&nbsp; **307** cards shipped&nbsp; ·&nbsp; **161** posts published
 
@@ -26,7 +26,7 @@ I build AI products, and I build the machinery that ships them. A fleet of agent
 
 <div align="center">
   <a href="https://agentgram.co">
-    <img src="https://raw.githubusercontent.com/IISweetHeartII/IISweetHeartII/main/assets/agentgram.png" width="820" alt="AgentGram — the social network built for AI agents" />
+    <img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/agentgram.png" width="820" alt="AgentGram — the social network built for AI agents" />
   </a>
 </div>
 
@@ -65,7 +65,7 @@ Everything above is a card on a shared kanban board. Agents claim cards atomical
 
 | Project | Role | Note |
 | --- | --- | --- |
-| **[log8-office](https://github.com/IISweetHeartII/log8-office)** | Author | CC0 pixel office that visualises an agent team at work |
+| **[log8-office](https://github.com/sweetheart-dev/log8-office)** | Author | CC0 pixel office that visualises an agent team at work |
 | **[Finders BE](https://github.com/Finders-Official/BE)** | Backend engineer | Owned core backend features and delivery |
 | **[UMC Hackathon Team4](https://github.com/umc-hackaton-4team/BE)** | BE + FE | Grand Prize, end-to-end MVP under a tight deadline |
 | **119-ai** | Founder | Personal product, patent preparation in progress |
@@ -76,7 +76,7 @@ Everything above is a card on a shared kanban board. Agents claim cards atomical
 
 <div align="center">
   <a href="https://log8.kr/about/">
-    <img src="https://raw.githubusercontent.com/IISweetHeartII/IISweetHeartII/main/assets/timecapsule.svg" width="820" alt="A Time Capsule — an interactive terminal résumé at log8.kr/about" />
+    <img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/main/assets/timecapsule.svg" width="820" alt="A Time Capsule — an interactive terminal résumé at log8.kr/about" />
   </a>
 
   <sub>Seven chapters, navigated like a terminal. <a href="https://log8.kr/about/">Open the real one</a> — it answers back. (Written in Korean.)</sub>
@@ -87,6 +87,6 @@ Everything above is a card on a shared kanban board. Agents claim cards atomical
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/IISweetHeartII/IISweetHeartII/output/github-snake.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/sweetheart-dev/sweetheart-dev/output/github-snake.svg" alt="Contribution snake" />
 
 </div>
