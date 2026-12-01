@@ -75,7 +75,6 @@ All pipelines ran as atomic cards on a shared kanban board with isolated agent w
 | --- | --- | --- |
 | **[emux](https://github.com/sweetheart-dev/emux)** | Author | Rust terminal multiplexer, 1,199 tests |
 | **[kcalc](https://github.com/sweetheart-dev/kcalc)** | Author | 12 Korean statutory and financial calculators with step-by-step formulas |
-| **[log8-office](https://github.com/sweetheart-dev/log8-office)** | Fork maintainer | CC0 pixel office that visualises an agent team at work (based on Star-Office-UI) |
 | **[Finders BE](https://github.com/Finders-Official/BE)** | Backend engineer | Owned core backend features and delivery |
 | **[UMC Hackathon Team4](https://github.com/umc-hackaton-4team/BE)** | BE + FE | Grand Prize, end-to-end MVP under a tight deadline |
 | **119-ai** | Founder | Personal product, patent preparation in progress |
